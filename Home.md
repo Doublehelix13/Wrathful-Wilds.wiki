@@ -1,1 +1,1 @@
-Welcome to the Wrathful-Wilds wiki!
+Welcome to the Wrathful Wilds wiki!
