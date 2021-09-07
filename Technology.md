@@ -3,6 +3,10 @@ Storage capacity of caches and portable tanks increased
 
 Link to YouTube tutorial series here
 
+Potions
+
+Enchanting
+
 # Forestry
 Link to tutorial here
 Custom bees added with Gendustry
