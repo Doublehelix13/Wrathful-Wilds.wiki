@@ -4,6 +4,7 @@ For each mob, add a short description:
 3. farmable?
 4. tamable? if so, what can it do?
 5. mountable? if so, what can it do?
+
 List drops with links to drops page
 
 # Lycanites Mobs
