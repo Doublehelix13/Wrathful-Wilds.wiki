@@ -35,3 +35,6 @@ List drops with links to drops page
 ## Goats
 ## Rabbits
 ## Other
+Draft Horses
+
+Peafowl
