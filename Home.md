@@ -1,1 +1,1 @@
-Welcome to the Wrathful Wilds wiki!
+Welcome to the Wrathful Wilds wiki!  You'll find a lot of helpful information here.  If you have any questions, always check here first before asking.  If you ask a question that is answered here, you will be ignored.
