@@ -1,5 +1,6 @@
 # Thermal Foundation/Expansion/Dynamics
 Storage capacity of caches and portable tanks increased
+
 Link to YouTube tutorial series here
 
 # Forestry
@@ -55,3 +56,6 @@ how to get draconium
 note new recipes for awakened draconium
 
 note recipes for changing dragon egg color
+
+# Flux Networks
+How to get flux
